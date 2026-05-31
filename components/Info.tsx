@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-unused-vars */
 import { formatUnits, parseUnits } from "viem"
 import { useAccount, useBalance } from "wagmi"
 

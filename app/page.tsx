@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 // import { ConnectButton } from '@rainbow-me/rainbowkit';
 import type { NextPage } from 'next';
 import Head from 'next/head';
@@ -29,8 +30,28 @@ const Home: NextPage = () => {
         </a>
       </footer>
     </>
+=======
+'use client';
+// import EthersERC20 from "@/components/EthersERC20";
+// import DeployERC20 from "@/components/DeployERC20";
+import WagmiErc20 from "@/components/WagmiErc20";
+// import EthersSendETH from "@/components/EthersSendETH";
+// import EthersBalanceChecker from "@/components/EthersBalanceChecker";
+// import ViemBalanceChecker from "@/components/ViemBalanceChecker";
+// import ViemSendETH from "@/components/ViemSendETH";
+>>>>>>> Stashed changes
 
+export default function Home() {
+  return (
+    <div>
+      {/* <EthersBalanceChecker /> */}
+      {/* <ViemBalanceChecker /> */}
+      {/* <ViemSendETH /> */}
+      {/* <EthersSendETH /> */}
+      {/* <DeployERC20 /> */}
+      <WagmiErc20 />
+      {/* <EthersERC20 /> */}
+      <WagmiErc20/>
+    </div>
   );
-};
-
-export default Home;
+}
