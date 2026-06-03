@@ -3,9 +3,9 @@ import type { NextPage } from 'next';
 import Head from 'next/head';
 import styles from '../styles/Home.module.css';
 import Header from '../components/Header';
-import Info from '../components/Info';
-import NetworkSwitcher from '../components/Switcher';
-import QueryErc20 from '@/components/QueryErc20'
+// import Info from '../components/Info';
+// import NetworkSwitcher from '../components/Switcher';
+// import QueryErc20 from '@/components/QueryErc20'
 const Home: NextPage = () => {
   return (
     <>
@@ -19,9 +19,9 @@ const Home: NextPage = () => {
       </Head>
       <Header />
       <main className={styles.main}>
-        <Info />
-        <NetworkSwitcher />
-        <QueryErc20/>
+        {/* <Info /> */}
+        {/* <NetworkSwitcher /> */}
+        {/* <QueryErc20/> */}
         <div>修建分支</div>
       </main>
       <footer className={styles.footer}>
